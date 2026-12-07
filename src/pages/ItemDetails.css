@@ -1,0 +1,518 @@
+
+/* ================================
+   PAGE BACKGROUND
+================================ */
+
+.details-page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 35px 24px 70px;
+  min-height: 80vh;
+  color: #172b50;
+}
+
+/* Back Link */
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #344fc2;
+  font-weight: 650;
+  font-size: 14px;
+  margin-bottom: 25px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.back-link:hover {
+  color: #172b50;
+  transform: translateX(-3px);
+}
+
+/* ================================
+   MAIN CARD
+================================ */
+
+.details-card {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: stretch;
+  gap: 25px;
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #dbe3f1;
+  border-radius: 24px;
+  box-shadow: 0 15px 45px rgba(27, 45, 90, 0.10);
+}
+
+/* ================================
+   LEFT SIDE
+================================ */
+
+.details-left {
+  min-width: 0;
+  background: #f1f5fc;
+  border-radius: 18px;
+  padding: 15px;
+}
+
+/* Image */
+
+.details-image {
+  width: 100%;
+  height: 310px;
+  padding: 12px;
+  background: #dce6f7;
+  border: 1px solid #cbd8ed;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.details-image:hover img {
+  transform: scale(1.035);
+}
+
+.details-no-image {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Item Content */
+
+.details-content {
+  padding: 23px 8px 8px;
+  min-width: 0;
+}
+
+.details-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.details-status {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.lost-badge {
+  background: #fee2e2;
+  color: #b42332;
+}
+
+.found-badge {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.returned-badge {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.details-category {
+  color: #475569;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.details-content h1 {
+  color: #142b58;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 19px 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.details-description {
+  color: #52627e;
+  line-height: 1.8;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Item Information */
+
+.details-info {
+  display: grid;
+  gap: 17px;
+  margin: 24px 0;
+  padding: 20px;
+  background: #e4ebf8;
+  border: 1px solid #d3def0;
+  border-radius: 14px;
+}
+
+.details-info > div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #344fc2;
+}
+
+.details-info > div svg {
+  flex-shrink: 0;
+}
+
+.details-info > div div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.details-info small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.details-info strong {
+  color: #1e3156;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Browse Button */
+
+.details-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 13px 23px;
+  background: #253f9e;
+  color: #ffffff;
+  border-radius: 10px;
+  font-weight: 650;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.details-button:hover {
+  background: #172b70;
+  transform: translateY(-2px);
+}
+
+/* ================================
+   RIGHT SIDE: CLAIM PANEL
+================================ */
+
+.details-right {
+  min-width: 0;
+  background: #e9efff;
+  border: 1px solid #d3defa;
+  border-radius: 18px;
+  padding: 28px;
+}
+
+/* Claim Section */
+
+.claim-section {
+  margin: 0;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Claim Icon */
+
+.claim-heading-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #253f9e;
+  color: #ffffff;
+  border-radius: 15px;
+  margin-bottom: 22px;
+  box-shadow: 0 6px 15px rgba(37, 63, 158, 0.2);
+}
+
+/* Claim Heading */
+
+.claim-section h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #142b58;
+  margin: 0 0 12px;
+}
+
+.claim-section > p {
+  color: #52627e;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 27px;
+}
+
+/* Form */
+
+.claim-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.claim-section label {
+  color: #1e3156;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.claim-section textarea {
+  width: 100%;
+  min-height: 165px;
+  padding: 15px;
+  background: #ffffff;
+  border: 1px solid #c5d2ed;
+  border-radius: 12px;
+  color: #1e3156;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+  transition: 0.2s;
+}
+
+.claim-section textarea::placeholder {
+  color: #8997b0;
+}
+
+.claim-section textarea:focus {
+  border-color: #344fc2;
+  box-shadow: 0 0 0 3px rgba(52, 79, 194, 0.13);
+}
+
+/* Submit Button */
+
+.claim-section button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px;
+  background: #253f9e;
+  color: #ffffff;
+  border: none;
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(37, 63, 158, 0.18);
+  transition: 0.2s;
+}
+
+.claim-section button:hover {
+  background: #172b70;
+  transform: translateY(-2px);
+}
+
+.claim-section button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Messages */
+
+.claim-success,
+.claim-error {
+  margin-top: 16px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+.claim-success {
+  color: #065f46;
+  background: #d1fae5;
+  border: 1px solid #a7f3d0;
+}
+
+.claim-error {
+  color: #991b1b;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+}
+
+/* Privacy Note */
+
+.claim-note {
+  display: block;
+  margin-top: 23px;
+  padding: 15px;
+  background: #dce6ff;
+  border: 1px solid #cbd8fa;
+  border-radius: 10px;
+  color: #40547b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* Unavailable Claim */
+
+.claim-unavailable {
+  padding: 35px 15px;
+  text-align: center;
+  color: #52627e;
+}
+
+.claim-unavailable svg {
+  color: #344fc2;
+}
+
+.claim-unavailable h2 {
+  color: #142b58;
+  font-size: 22px;
+  margin: 15px 0 8px;
+}
+
+.claim-unavailable p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Loading and Error */
+
+.details-message,
+.details-error {
+  text-align: center;
+  padding: 50px 15px;
+  font-weight: 600;
+}
+
+.details-message {
+  color: #52627e;
+}
+
+.details-error {
+  color: #b42332;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 850px) {
+  .details-card {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 18px;
+  }
+
+  .details-left {
+    padding: 12px;
+  }
+
+  .details-right {
+    padding: 20px;
+  }
+
+  .details-image {
+    height: 270px;
+  }
+
+  .details-content h1 {
+    font-size: 26px;
+  }
+
+  .claim-section h2 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 650px) {
+  .details-page {
+    padding: 25px 15px 45px;
+  }
+
+  .details-card {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 12px;
+    border-radius: 18px;
+  }
+
+  .details-left {
+    padding: 12px;
+  }
+
+  .details-image {
+    height: 250px;
+  }
+
+  .details-content {
+    padding: 19px 5px 5px;
+  }
+
+  .details-content h1 {
+    font-size: 25px;
+  }
+
+  .details-info {
+    padding: 17px;
+  }
+
+  .details-button {
+    width: 100%;
+  }
+
+  .details-right {
+    padding: 22px;
+  }
+
+  .claim-section {
+    padding: 5px 0;
+  }
+
+  .claim-section h2 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 380px) {
+  .details-image {
+    height: 220px;
+  }
+
+  .details-content h1 {
+    font-size: 22px;
+  }
+
+  .details-card {
+    padding: 9px;
+  }
+}

@@ -1,0 +1,513 @@
+
+/* ================================
+   CLAIMS PAGE
+================================ */
+
+.claims-page {
+  max-width: 1150px;
+  min-height: 80vh;
+  margin: 0 auto;
+  padding: 35px 24px 70px;
+  color: #172b50;
+}
+
+/* Back Link */
+
+.claims-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+  color: #344fc2;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.claims-back-link:hover {
+  color: #172b70;
+}
+
+/* Header */
+
+.claims-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px;
+  background: linear-gradient(120deg, #172b70, #344fc2);
+  border-radius: 20px;
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(37, 63, 158, 0.18);
+}
+
+.claims-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #c7d2fe;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+}
+
+.claims-header h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.claims-header p {
+  margin: 0;
+  color: #dce5ff;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Refresh Button */
+
+.claims-refresh-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.13);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.claims-refresh-btn:hover {
+  background: rgba(255, 255, 255, 0.23);
+}
+
+.claims-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ================================
+   TABS
+================================ */
+
+.claims-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 28px 0 22px;
+  padding: 7px;
+  background: #e8eefb;
+  border: 1px solid #d9e2f3;
+  border-radius: 13px;
+}
+
+.claims-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex: 1;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #52627e;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.claims-tabs button span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 23px;
+  height: 23px;
+  padding: 0 6px;
+  border-radius: 20px;
+  background: #d5def0;
+  color: #344fc2;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.claims-tabs button.active {
+  background: #253f9e;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(37, 63, 158, 0.2);
+}
+
+.claims-tabs button.active span {
+  background: #ffffff;
+  color: #253f9e;
+}
+
+/* ================================
+   CLAIM LIST
+================================ */
+
+.claims-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.claim-card {
+  min-width: 0;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #dce4f2;
+  border-radius: 17px;
+  box-shadow: 0 6px 20px rgba(27, 45, 90, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.claim-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(27, 45, 90, 0.10);
+}
+
+/* Card Header */
+
+.claim-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.claim-id {
+  color: #66799e;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.claim-card-top h3 {
+  margin: 7px 0 0;
+  color: #142b58;
+  font-size: 20px;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+/* Status */
+
+.claim-status {
+  flex-shrink: 0;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.claim-status-approved {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.claim-status-rejected {
+  background: #fee2e2;
+  color: #b42332;
+}
+
+.claim-status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* Claim Person */
+
+.claim-person {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px;
+  background: #eef3ff;
+  border-radius: 9px;
+  color: #344fc2;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* Claim Reason */
+
+.claim-reason {
+  margin: 18px 0;
+}
+
+.claim-reason strong {
+  color: #263b63;
+  font-size: 13px;
+}
+
+.claim-reason p {
+  margin: 8px 0 0;
+  padding: 13px;
+  background: #f4f6fb;
+  border: 1px solid #e6ebf5;
+  border-radius: 10px;
+  color: #52627e;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* Card Bottom */
+
+.claim-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid #edf0f5;
+}
+
+.claim-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #8490a8;
+  font-size: 11px;
+}
+
+.claim-item-link {
+  color: #344fc2;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.claim-item-link:hover {
+  color: #172b70;
+  text-decoration: underline;
+}
+
+/* ================================
+   APPROVE / REJECT
+================================ */
+
+.claim-review-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.claim-review-actions button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  flex: 1;
+  padding: 11px 10px;
+  border: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.claim-approve-btn {
+  background: #047857;
+  color: #ffffff;
+}
+
+.claim-approve-btn:hover {
+  background: #065f46;
+}
+
+.claim-reject-btn {
+  background: #fee2e2;
+  color: #b42332;
+}
+
+.claim-reject-btn:hover {
+  background: #fecaca;
+}
+
+.claim-review-actions button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ================================
+   CONTACT DETAILS
+================================ */
+
+.claim-contact-section {
+  margin-top: 18px;
+  padding-top: 17px;
+  border-top: 1px solid #e6ebf5;
+}
+
+.claim-contact-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: #253f9e;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.claim-contact-btn:hover {
+  background: #172b70;
+}
+
+.claim-contact-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.claim-contact-details {
+  padding: 17px;
+  background: #eaf0ff;
+  border: 1px solid #d3defa;
+  border-radius: 12px;
+}
+
+.claim-contact-details h4 {
+  margin: 0 0 15px;
+  color: #142b58;
+  font-size: 16px;
+}
+
+.claim-contact-details > div {
+  margin-bottom: 13px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #dce4f2;
+  border-radius: 9px;
+}
+
+.claim-contact-details > div strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #344fc2;
+  font-size: 12px;
+}
+
+.claim-contact-details > div p {
+  margin: 4px 0;
+  color: #263b63;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.claim-contact-details small {
+  display: block;
+  color: #52627e;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* ================================
+   EMPTY / ERROR STATES
+================================ */
+
+.claims-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 270px;
+  padding: 30px;
+  background: #eef3ff;
+  border: 1px dashed #bdcbea;
+  border-radius: 16px;
+  color: #64748b;
+  text-align: center;
+}
+
+.claims-empty svg {
+  color: #344fc2;
+  margin-bottom: 12px;
+}
+
+.claims-empty h3 {
+  margin: 0 0 8px;
+  color: #142b58;
+  font-size: 19px;
+}
+
+.claims-empty p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.claims-error {
+  padding: 20px;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  color: #991b1b;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 800px) {
+  .claims-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .claims-page {
+    padding: 25px 15px 45px;
+  }
+
+  .claims-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 23px;
+  }
+
+  .claims-header h1 {
+    font-size: 27px;
+  }
+
+  .claims-refresh-btn {
+    width: 100%;
+  }
+
+  .claims-tabs {
+    flex-direction: column;
+  }
+
+  .claims-tabs button {
+    justify-content: space-between;
+  }
+
+  .claim-card {
+    padding: 17px;
+  }
+
+  .claim-card-top h3 {
+    font-size: 18px;
+  }
+
+  .claim-review-actions {
+    flex-direction: column;
+  }
+}
