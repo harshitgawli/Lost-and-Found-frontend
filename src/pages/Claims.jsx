@@ -13,9 +13,9 @@ import {
 
 import Navbar from "../components/Navbar";
 import "./Claims.css";
+import API_BASE_URL from "../config/api";
 
-const API_URL = "http://localhost:8080/api/claims";
-
+const API_URL = `${API_BASE_URL}/api/claims`;
 function Claims() {
   const [myClaims, setMyClaims] = useState([]);
   const [incomingClaims, setIncomingClaims] = useState([]);

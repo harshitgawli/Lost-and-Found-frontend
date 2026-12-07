@@ -11,8 +11,9 @@ import {
 
 import Navbar from "../components/Navbar";
 import "./Report.css";
+import API_BASE_URL from "../config/api";
 
-const API_URL = "http://localhost:8080";
+const API_URL = `${API_BASE_URL}`;
 
 function Report() {
   const [status, setStatus] = useState("LOST");
@@ -257,6 +258,7 @@ function Report() {
                   </>
                 )}
               </label>
+
 
               <input
                 id="itemImage"

@@ -12,6 +12,7 @@ import {
 
 import Navbar from "../components/Navbar";
 import "./ItemDetails.css";
+import API_BASE_URL from "../config/api";
 
 function ItemDetails() {
   const { id } = useParams();
@@ -28,7 +29,7 @@ function ItemDetails() {
   useEffect(() => {
     setLoading(true);
 
-    fetch(`http://localhost:8080/api/items/${id}`)
+    fetch(`${API_BASE_URL}/api/items/${id}`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("Item not found");
@@ -63,7 +64,7 @@ function ItemDetails() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/claims/${id}`,
+        `${API_BASE_URL}/api/claims/${id}`,
         {
           method: "POST",
           headers: {

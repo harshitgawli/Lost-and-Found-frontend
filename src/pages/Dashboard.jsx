@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
+import API_BASE_URL from "../config/api";
 import {
     UserRound,
     Mail,
@@ -17,7 +18,7 @@ import {
     ClipboardList
 } from "lucide-react";
 
-const API_URL = "http://localhost:8080";
+const API_URL = `${API_BASE_URL}`;
 
 function Dashboard() {
     const { user, logout, loading } = useAuth();

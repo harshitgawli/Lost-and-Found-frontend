@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
+import API_BASE_URL from "../config/api";
 
 import {
   Search,
@@ -34,7 +35,7 @@ function Home() {
   ];
 
   useEffect(() => {
-    fetch("http://localhost:8080/api/items")
+    fetch(`${API_BASE_URL}/api/items`)
       .then((response) => {
         if (!response.ok) {
           throw new Error("Could not load items");

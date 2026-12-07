@@ -4,9 +4,9 @@ import { Link, useSearchParams } from "react-router-dom";
 import { Search, MapPin, CalendarDays, ImageOff } from "lucide-react";
 import Navbar from "../components/Navbar";
 import "./Browse.css";
+import API_BASE_URL from "../config/api";
 
-const API_URL = "http://localhost:8080/api/items";
-
+const API_URL = `${API_BASE_URL}/api/items`;
 function Browse() {
   const [searchParams] = useSearchParams();
 
